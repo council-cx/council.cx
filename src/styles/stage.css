@@ -1,4 +1,5 @@
 #track{position:relative;height:620vh}
 @supports (height:1svh){#track{height:620svh}}
 .stage{position:sticky;top:0;height:100vh;overflow:hidden;background:var(--sky)}
-@supports (height:1svh){.stage{height:100svh}}
+/* lvh, not svh: when the mobile URL bar collapses, an svh stage leaves a strip of page background at the bottom */
+@supports (height:1lvh){.stage{height:100lvh}}

@@ -12,7 +12,7 @@ export interface ChapterLink {
   href: string;
   /** Accessible name when the visible label alone (e.g. a handle) is not descriptive. */
   ariaLabel?: string;
-  icon?: "x" | "mail";
+  icon?: "x" | "mail" | "github";
 }
 
 export interface Chapter {
@@ -65,6 +65,7 @@ export const CHAPTERS: Chapter[] = [
     links: [
       { label: "contact@council.cx", href: "mailto:contact@council.cx", icon: "mail" },
       { label: "@councilcx", href: "https://x.com/councilcx", ariaLabel: "@councilcx on X", icon: "x" },
+      { label: "GitHub", href: "https://github.com/council-cx", ariaLabel: "Council on GitHub", icon: "github" },
     ],
   },
 ];
